@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "what-you-re-designing-arkstation-is-a-productivi-mrztj2s1",
+  "title": "what-you-re-designing-arkstation-is-a-productivi",
+  "version": "0.1.0",
+  "description": "--- name: \"what-you-re-designing-arkstation-is-a-productivi\" category: Brands surface: web colors: ground: \"#050607\" surface: \"#121212\" bone: \"#efe9db\" dim: \"#a6a398\" line: \"#262626\" ember: \"#d99a4e\" patina: \"#79c4b7\" --",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
